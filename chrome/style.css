@@ -1,0 +1,22 @@
+.silksong-placeholder {
+  background: #181818;
+  color: #ff5252;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.silksong-meta {
+  display: block;
+  color: #aaa;
+  font-size: 12px;
+  font-weight: normal;
+  margin-top: 4px;
+}
+
+.silksong-meta a {
+  color: #66aaff;
+  text-decoration: underline;
+}

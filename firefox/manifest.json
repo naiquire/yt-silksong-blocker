@@ -1,0 +1,13 @@
+{
+  "manifest_version": 2,
+  "name": "Silksong Spoiler Blocker",
+  "version": "1.0",
+  "description": "Hides YouTube videos with 'Silksong' in the title and replaces them with a spoiler warning.",
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}
